@@ -1,0 +1,55 @@
+LINUX COMMANDS AND THEIR USES
+=============================
+
+Project: DeveloperPortfolio
+Section: Linux Environment Setup
+
+1. pwd
+   Purpose: Displays the present working directory.
+
+2. whoami
+   Purpose: Displays the current logged-in username.
+
+3. uname -a
+   Purpose: Displays complete Linux kernel information.
+
+4. cat /etc/os-release
+   Purpose: Displays operating system details and version.
+
+5. lscpu
+   Purpose: Displays CPU architecture and processor information.
+
+6. free -h
+   Purpose: Displays RAM and memory usage in a human-readable format.
+
+7. df -h
+   Purpose: Displays disk space and filesystem usage.
+
+8. ls
+   Purpose: Lists files and directories.
+
+9. mkdir
+   Purpose: Creates a new directory.
+
+10. cd
+    Purpose: Changes the current working directory.
+
+11. touch
+    Purpose: Creates an empty file.
+
+12. cat
+    Purpose: Displays the contents of a file.
+
+13. clear
+    Purpose: Clears the terminal screen.
+
+14. ls -l
+    Purpose: Displays files with detailed information.
+
+15. history
+    Purpose: Displays previously executed commands.
+
+Conclusion:
+These Linux commands helped me understand the Linux terminal,
+check system information, manage files and directories, and
+work with the Ubuntu environment using WSL 2.
